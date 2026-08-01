@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import { MotionReveal } from '@/components/MotionReveal'
+import { HERO_IMAGES } from '@/lib/site'
 
 export function PageHero({
   eyebrow,
@@ -16,11 +17,11 @@ export function PageHero({
         <div className="relative isolate overflow-hidden rounded-[10px] bg-charcoal text-white">
           <div className="absolute inset-0" aria-hidden="true">
             <Image
-              src="/images/hero-visual.png"
+              src={HERO_IMAGES.page}
               alt=""
               fill
               priority
-              className="object-cover object-center opacity-[0.18]"
+              className="object-cover object-[center_right] opacity-[0.18]"
             />
             <div className="absolute inset-0 bg-black/70" />
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(226,39,38,0.22),transparent_34%),linear-gradient(110deg,rgba(20,20,20,0.94),rgba(20,20,20,0.82))]" />

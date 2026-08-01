@@ -6,7 +6,7 @@ import { SectionBackdrop } from '@/components/SectionBackdrop'
 import { SiteFooter } from '@/components/SiteFooter'
 import { SiteHeader } from '@/components/SiteHeader'
 import { SiteShell } from '@/components/SiteShell'
-import { ENGINEERING_PRINCIPLES, FEATURE_STRIP, buildMetadata } from '@/lib/site'
+import { ENGINEERING_PRINCIPLES, FEATURE_STRIP, HERO_IMAGES, buildMetadata } from '@/lib/site'
 import { ArrowRight, Clock3, Target, Users, BarChart3 } from 'lucide-react'
 
 export const metadata = buildMetadata({
@@ -48,11 +48,12 @@ export default function HomePage() {
         </section>
 
         {/* Block 3 — hero image background (content-width aligned) */}
-        <section id="about" className="bg-white py-6 sm:py-8 [scroll-margin-top:92px]">
-          <div className="section-shell">
-            <div className="relative overflow-hidden rounded-[10px] bg-charcoal px-6 py-14 text-white sm:px-8 sm:py-20 lg:px-10 lg:py-24">
-              <SectionBackdrop tone="dark" />
-              <div className="relative grid gap-12 lg:grid-cols-[340px_minmax(0,1fr)] lg:items-start">
+        <section id="about" className="bg-white [scroll-margin-top:92px]">
+          <div className="section-shell py-6 sm:py-8 lg:py-10">
+            <div className="relative isolate overflow-hidden rounded-[10px] bg-charcoal text-white">
+              <SectionBackdrop tone="dark" objectPosition="object-[68%_88%]" />
+              <div className="relative px-6 py-14 sm:px-8 sm:py-20 lg:px-10 lg:py-24">
+                <div className="relative grid gap-12 lg:grid-cols-[340px_minmax(0,1fr)] lg:items-start">
                 <MotionReveal>
                   <p className="eyebrow">How We Build</p>
                   <h2 className="font-display mt-4 text-[2.55rem] leading-[0.96] font-semibold uppercase tracking-[0.01em] text-white sm:text-[3rem]">
@@ -103,6 +104,7 @@ export default function HomePage() {
                       </MotionReveal>
                     )
                   })}
+                </div>
                 </div>
               </div>
             </div>
@@ -218,9 +220,9 @@ export default function HomePage() {
               <div
                 className="absolute inset-0 opacity-[0.18]"
                 style={{
-                  backgroundImage: 'url(/images/hero-visual.png)',
+                  backgroundImage: `url(${HERO_IMAGES.contact})`,
                   backgroundSize: 'cover',
-                  backgroundPosition: 'center',
+                  backgroundPosition: 'center right',
                 }}
               />
               <div className="relative mx-auto max-w-2xl">

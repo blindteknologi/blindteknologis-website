@@ -1,19 +1,28 @@
 import Image from 'next/image'
+import { HERO_IMAGES } from '@/lib/site'
 
 type SectionBackdropProps = {
   /** Dark charcoal overlay strength for light copy on dark sections */
   tone?: 'dark' | 'light'
+  /** Background image path under /public */
+  src?: string
+  /** Tailwind object-position utility for focal point */
+  objectPosition?: string
 }
 
-/** Reuses the homepage hero visual as a constrained section background. */
-export function SectionBackdrop({ tone = 'dark' }: SectionBackdropProps) {
+/** Reuses hero art as a constrained section background. */
+export function SectionBackdrop({
+  tone = 'dark',
+  src = HERO_IMAGES.platform,
+  objectPosition = 'object-[center_72%]',
+}: SectionBackdropProps) {
   return (
     <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
       <Image
-        src="/images/hero-visual.png"
+        src={src}
         alt=""
         fill
-        className="object-cover object-[72%_center] opacity-[0.22]"
+        className={`object-cover opacity-[0.22] ${objectPosition}`}
         sizes="100vw"
       />
       {tone === 'dark' ? (

@@ -21,6 +21,15 @@ export const CONTACT_EMAILS = {
   privacy: 'privacy@blindteknologis.com',
 } as const
 
+/** Hero / section backdrop art — one image per dark inset band + inner pages + OG */
+export const HERO_IMAGES = {
+  home: '/images/hero-home.png',
+  platform: '/images/hero-platform.png',
+  contact: '/images/hero-contact.png',
+  page: '/images/hero-page.png',
+  og: '/images/hero-og.png',
+} as const
+
 export const HERO_BULLETS = [
   'Identify missed opportunities and recover more approved work.',
   'Give advisors back time by reducing manual write-up and follow-up steps.',
@@ -167,7 +176,7 @@ export function buildMetadata({
       type: 'website',
       images: [
         {
-          url: absoluteUrl('/images/hero-visual.png'),
+          url: absoluteUrl(HERO_IMAGES.og),
           width: 1536,
           height: 1024,
           alt: `${SITE_NAME} hero visual`,
@@ -178,7 +187,7 @@ export function buildMetadata({
       card: 'summary_large_image',
       title: fullTitle,
       description: fullDescription,
-      images: [absoluteUrl('/images/hero-visual.png')],
+      images: [absoluteUrl(HERO_IMAGES.og)],
     },
   }
 }
