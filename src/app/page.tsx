@@ -6,7 +6,7 @@ import { SectionBackdrop } from '@/components/SectionBackdrop'
 import { SiteFooter } from '@/components/SiteFooter'
 import { SiteHeader } from '@/components/SiteHeader'
 import { SiteShell } from '@/components/SiteShell'
-import { ENGINEERING_PRINCIPLES, FEATURE_STRIP, HERO_IMAGES, buildMetadata } from '@/lib/site'
+import { ENGINEERING_PRINCIPLES, FEATURE_STRIP, buildMetadata } from '@/lib/site'
 import { ArrowRight, Clock3, Target, Users, BarChart3 } from 'lucide-react'
 
 export const metadata = buildMetadata({
@@ -213,39 +213,27 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section id="contact" className="bg-[#1a1a1a] py-10 [scroll-margin-top:92px] sm:py-12">
-          <div className="section-shell">
-            <div className="relative overflow-hidden rounded-[10px] bg-charcoal px-6 py-14 text-center sm:px-10">
-              <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(226,39,38,0.22),transparent_28%),linear-gradient(135deg,rgba(26,26,26,0.96),rgba(26,26,26,0.82))]" />
-              <div
-                className="absolute inset-0 opacity-[0.18]"
-                style={{
-                  backgroundImage: `url(${HERO_IMAGES.contact})`,
-                  backgroundSize: 'cover',
-                  backgroundPosition: 'center right',
-                }}
-              />
-              <div className="relative mx-auto max-w-2xl">
-                <MotionReveal>
-                  <h2 className="font-display text-[2.7rem] leading-[0.95] font-semibold uppercase tracking-[0.01em] text-white sm:text-[3.6rem]">
-                    Ready to Modernize
-                    <br />
-                    Your Shop?
-                  </h2>
-                  <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-white/68 sm:text-base">
-                    Request early access to follow TekBox development, or contact us about Tekmetric
-                    and shop-system integration planning.
-                  </p>
-                  <Link
-                    href="/request-early-access/"
-                    className="pill-button mt-8 bg-brand-red text-white hover:bg-brand-red-strong"
-                  >
-                    Request Early Access
-                    <ArrowRight size={14} aria-hidden="true" />
-                  </Link>
-                </MotionReveal>
-              </div>
-            </div>
+        {/* Block 7 — white CTA */}
+        <section id="contact" className="bg-white py-18 sm:py-24 [scroll-margin-top:92px]">
+          <div className="section-shell max-w-3xl text-center">
+            <MotionReveal>
+              <h2 className="section-heading">
+                Ready to Modernize
+                <br />
+                Your Shop?
+              </h2>
+              <p className="section-copy mx-auto mt-5 max-w-xl">
+                Request early access to follow TekBox development, or contact us about Tekmetric
+                and shop-system integration planning.
+              </p>
+              <Link
+                href="/request-early-access/"
+                className="pill-button mt-8 bg-brand-red text-white hover:bg-brand-red-strong"
+              >
+                Request Early Access
+                <ArrowRight size={14} aria-hidden="true" />
+              </Link>
+            </MotionReveal>
           </div>
         </section>
       </main>
