@@ -21,6 +21,15 @@ export const CONTACT_EMAILS = {
   privacy: 'privacy@blindteknologis.com',
 } as const
 
+/** Hero / section backdrop art — one image per dark inset band + inner pages + OG */
+export const HERO_IMAGES = {
+  home: '/images/hero-home.png',
+  platform: '/images/hero-platform.png',
+  contact: '/images/hero-contact.png',
+  page: '/images/hero-page.png',
+  og: '/images/hero-og.png',
+} as const
+
 export const HERO_BULLETS = [
   'Identify missed opportunities and recover more approved work.',
   'Give advisors back time by reducing manual write-up and follow-up steps.',
@@ -51,37 +60,32 @@ export const FEATURE_STRIP = [
   },
 ] as const
 
-export const PLATFORM_CARDS = [
+/** Company-level engineering principles — homepage altitude. Feature-by-feature detail lives on /products/. */
+export const ENGINEERING_PRINCIPLES = [
   {
-    title: 'Vehicle Intelligence',
-    description: 'Decode a VIN and compose a clear view of vehicle identity, capabilities, and service context.',
-    href: '/products/',
+    title: 'Provenance on Every Fact',
+    description:
+      'Every data point we surface is tracked back to its source — nothing is guessed or presented as more certain than it is.',
+    href: '/about/',
   },
   {
-    title: 'Maintenance Intelligence',
-    description: 'Evaluate due, due soon, overdue, and not-applicable services from mileage and history.',
-    href: '/products/',
-  },
-  {
-    title: 'Evidence & Honesty',
-    description: 'Show why a fact is known or unknown — never invent automotive certainty.',
-    href: '/products/',
+    title: 'Honest About Unknowns',
+    description:
+      'When something isn\u2019t verified, we say so. We fail closed instead of inventing automotive certainty.',
+    href: '/about/',
     highlight: true,
   },
   {
-    title: 'Service History',
-    description: 'Capture prior work so recommendations stay grounded in what the vehicle has already received.',
-    href: '/products/',
-  },
-  {
-    title: 'Shop System Integrations',
-    description: 'Sit on top of existing shop systems — starting with Tekmetric — without replacing them.',
+    title: 'Built to Sit Alongside',
+    description:
+      'Our software integrates with the shop systems you already run — starting with Tekmetric — instead of replacing them.',
     href: '/integrations/',
   },
   {
-    title: 'Service Advisor Dashboard',
-    description: 'Give advisors one place to review decode, capabilities, maintenance, and evidence together.',
-    href: '/products/',
+    title: 'Engineered for Production',
+    description:
+      'Structured QA, CI, and review processes stand behind every release. We build software, not demos.',
+    href: '/about/',
   },
 ] as const
 
@@ -172,7 +176,7 @@ export function buildMetadata({
       type: 'website',
       images: [
         {
-          url: absoluteUrl('/images/hero-visual.png'),
+          url: absoluteUrl(HERO_IMAGES.og),
           width: 1536,
           height: 1024,
           alt: `${SITE_NAME} hero visual`,
@@ -183,7 +187,7 @@ export function buildMetadata({
       card: 'summary_large_image',
       title: fullTitle,
       description: fullDescription,
-      images: [absoluteUrl('/images/hero-visual.png')],
+      images: [absoluteUrl(HERO_IMAGES.og)],
     },
   }
 }

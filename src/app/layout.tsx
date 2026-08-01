@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import type { Metadata } from 'next'
 import './globals.css'
-import { DEFAULT_DESCRIPTION, SITE_NAME, SITE_URL, absoluteUrl } from '@/lib/site'
+import { DEFAULT_DESCRIPTION, HERO_IMAGES, SITE_NAME, SITE_URL, absoluteUrl } from '@/lib/site'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     description: DEFAULT_DESCRIPTION,
     images: [
       {
-        url: absoluteUrl('/images/hero-visual.png'),
+        url: absoluteUrl(HERO_IMAGES.og),
         width: 1536,
         height: 1024,
         alt: `${SITE_NAME} platform preview`,
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: `${SITE_NAME} | Shop Intelligence for Modern Service Operations`,
     description: DEFAULT_DESCRIPTION,
-    images: [absoluteUrl('/images/hero-visual.png')],
+    images: [absoluteUrl(HERO_IMAGES.og)],
   },
 }
 

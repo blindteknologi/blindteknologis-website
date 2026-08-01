@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { ArrowRight, CircleCheck } from 'lucide-react'
-import { HERO_BULLETS } from '@/lib/site'
+import { HERO_BULLETS, HERO_IMAGES } from '@/lib/site'
 
 export function HomeHero() {
   return (
@@ -13,7 +13,7 @@ export function HomeHero() {
             <div
               className="absolute inset-0 opacity-[0.28]"
               style={{
-                backgroundImage: 'url(/images/hero-visual.png)',
+                backgroundImage: `url(${HERO_IMAGES.home})`,
                 backgroundSize: 'cover',
                 backgroundPosition: 'center right',
               }}
