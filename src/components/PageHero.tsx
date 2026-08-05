@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import { MotionReveal } from '@/components/MotionReveal'
-import { HERO_IMAGES } from '@/lib/site'
+import { HERO_BACKDROP_OPACITY, HERO_IMAGES } from '@/lib/site'
 
 export function PageHero({
   eyebrow,
@@ -21,10 +21,11 @@ export function PageHero({
               alt=""
               fill
               priority
-              className="object-cover object-[center_right] opacity-[0.18]"
+              className="object-cover object-[center_right]"
+              style={{ opacity: HERO_BACKDROP_OPACITY.page }}
             />
-            <div className="absolute inset-0 bg-black/70" />
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(226,39,38,0.22),transparent_34%),linear-gradient(110deg,rgba(20,20,20,0.94),rgba(20,20,20,0.82))]" />
+            <div className="absolute inset-0 bg-black/42" />
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(226,39,38,0.22),transparent_34%),linear-gradient(110deg,rgba(20,20,20,0.84),rgba(20,20,20,0.68))]" />
           </div>
 
           <div className="relative px-6 py-14 sm:px-8 sm:py-20 lg:px-10 lg:py-24">

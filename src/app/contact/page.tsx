@@ -31,7 +31,7 @@ export default function ContactPage() {
         <PageHero
           eyebrow="Contact"
           title="Talk With the Blind Teknologis Team"
-          description="Whether you want to discuss early access, system fit, or where Blind Teknologis could help your operation first, this page routes the conversation to the right place."
+          description="Whether you want to discuss early access, Tekmetric API diligence, or where Blind Teknologis could help your operation first, this page routes the conversation to the right place."
         />
 
         <section className="bg-white py-18 sm:py-24">
