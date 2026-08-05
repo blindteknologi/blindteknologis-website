@@ -32,10 +32,10 @@ export function SiteHeader() {
           <Image
             src="/logo.png"
             alt={SITE_NAME}
-            width={300}
-            height={90}
+            width={432}
+            height={288}
             priority
-            className="h-[60px] w-auto sm:h-[66px] lg:h-[72px]"
+            className="h-[52px] w-auto sm:h-[58px] lg:h-[64px]"
           />
         </Link>
 

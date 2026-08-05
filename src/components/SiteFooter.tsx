@@ -38,14 +38,14 @@ export function SiteFooter() {
                 <Image
                   src="/logo-on-dark.png"
                   alt={SITE_NAME}
-                  width={300}
-                  height={90}
-                  className="h-[60px] w-auto sm:h-[66px]"
+                  width={432}
+                  height={288}
+                  className="h-[52px] w-auto sm:h-[58px]"
                 />
               </Link>
               <p className="mt-5 max-w-xs text-sm leading-7 text-white/55">
-                Intelligent software for automotive service operations. Built to help shops save
-                time, improve accuracy, and recover more missed revenue.
+                Blind Teknologis builds TekBox — service intelligence software in active development,
+                designed to sit on top of shop systems like Tekmetric.
               </p>
               <div className="mt-6 flex gap-3" aria-hidden="true">
                 {(['LinkedIn', 'X', 'GitHub'] as const).map((label) => (

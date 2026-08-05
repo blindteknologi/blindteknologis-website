@@ -16,8 +16,8 @@ export const metadata = buildMetadata({
 
 const benefits = [
   'Share the workflow pain points your shop wants to improve first.',
-  'Tell the team which systems are already part of your daily operation.',
-  'Start with the modules that best fit your current shop needs.',
+  'Tell the team which shop systems are already part of your daily operation.',
+  'Follow TekBox development milestones and integration planning as they land.',
 ] as const
 
 export default function RequestEarlyAccessPage() {

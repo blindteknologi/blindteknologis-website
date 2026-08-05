@@ -1,14 +1,20 @@
 {
   "name": "Blind Teknologis",
   "short_name": "Blind Teknologis",
-  "description": "Enterprise workflow automation for automotive service",
+  "description": "Automotive service intelligence software. TekBox is in active development.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#050505",
-  "theme_color": "#050505",
+  "background_color": "#141414",
+  "theme_color": "#141414",
   "icons": [
     {
       "src": "/logo.png",
+      "sizes": "1024x682",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"

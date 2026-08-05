@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 export const SITE_NAME = 'Blind Teknologis'
 export const SITE_URL = 'https://blindteknologis.com'
 export const DEFAULT_DESCRIPTION =
-  'Blind Teknologis builds TekBox — a knowledge platform that helps automotive repair shops recover missed revenue, reduce paperwork, and deliver clearer service advisor intelligence.'
+  'Blind Teknologis builds TekBox — a knowledge platform in active development for automotive service operations. TekBox sits on top of shop management systems like Tekmetric to deliver provenance-backed vehicle intelligence and honest data-gap handling.'
 
 export const NAV_ITEMS = [
   { label: 'Home', homeHref: '#top', pageHref: '/' },
@@ -25,38 +25,46 @@ export const CONTACT_EMAILS = {
 export const HERO_IMAGES = {
   home: '/images/hero-home.png',
   platform: '/images/hero-platform.png',
+  products: '/images/hero-page.png',
   contact: '/images/hero-contact.png',
   page: '/images/hero-page.png',
   og: '/images/hero-og.png',
 } as const
 
+/** Shared hero backdrop visibility tuning */
+export const HERO_BACKDROP_OPACITY = {
+  home: 0.52,
+  section: 0.46,
+  page: 0.44,
+} as const
+
 export const HERO_BULLETS = [
-  'Identify missed opportunities and recover more approved work.',
-  'Give advisors back time by reducing manual write-up and follow-up steps.',
-  'Improve consistency across inspections, recommendations, and delivery.',
-  'Create a clearer customer experience without adding more paperwork.',
+  'Designed to surface missed opportunities and help recover more approved work.',
+  'Built to give advisors back time by reducing manual write-up and follow-up steps.',
+  'Aims to improve consistency across inspections, recommendations, and delivery.',
+  'Focused on clearer customer communication without adding more paperwork.',
 ] as const
 
 export const FEATURE_STRIP = [
   {
     title: 'Save Hours Daily',
     description:
-      'Reduce repetitive documentation and manual lookups so advisors spend more time with customers.',
+      'Designed to reduce repetitive documentation and manual lookups so advisors can spend more time with customers.',
   },
   {
     title: 'Improve Accuracy',
     description:
-      'Bring the right vehicle and service context forward before details are missed or rework begins.',
+      'Built to bring the right vehicle and service context forward before details are missed or rework begins.',
   },
   {
     title: 'Deliver Better Experiences',
     description:
-      'Make repair recommendations easier to explain, easier to approve, and easier to trust.',
+      'Aims to make repair recommendations easier to explain, approve, and trust — with provenance on every fact.',
   },
   {
     title: 'Increase Profitability',
     description:
-      'Recover missed revenue opportunities while building a more consistent service process.',
+      'Focused on recovering missed revenue opportunities while building a more consistent service process.',
   },
 ] as const
 
