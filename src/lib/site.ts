@@ -33,9 +33,9 @@ export const HERO_IMAGES = {
 
 /** Shared hero backdrop visibility tuning */
 export const HERO_BACKDROP_OPACITY = {
-  home: 0.52,
-  section: 0.46,
-  page: 0.44,
+  home: 0.65,
+  section: 0.58,
+  page: 0.55,
 } as const
 
 export const HERO_BULLETS = [

@@ -28,8 +28,8 @@ export function SectionBackdrop({
       />
       {tone === 'dark' ? (
         <>
-          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(20,20,20,0.84)_0%,rgba(20,20,20,0.74)_50%,rgba(20,20,20,0.66)_100%)]" />
-          <div className="absolute inset-0 bg-black/14" />
+          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(20,20,20,0.68)_0%,rgba(20,20,20,0.58)_50%,rgba(20,20,20,0.48)_100%)]" />
+          <div className="absolute inset-0 bg-black/8" />
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(226,39,38,0.14),transparent_32%)]" />
         </>
       ) : (
