@@ -19,9 +19,9 @@ export function HomeHero() {
                 opacity: HERO_BACKDROP_OPACITY.home,
               }}
             />
-            <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(20,20,20,0.88)_0%,rgba(20,20,20,0.78)_44%,rgba(20,20,20,0.58)_100%)]" />
-            <div className="absolute inset-0 bg-black/12" />
-            <div className="absolute inset-0 shadow-[inset_0_0_140px_rgba(0,0,0,0.42)]" />
+            <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(20,20,20,0.72)_0%,rgba(20,20,20,0.62)_44%,rgba(20,20,20,0.42)_100%)]" />
+            <div className="absolute inset-0 bg-black/6" />
+            <div className="absolute inset-0 shadow-[inset_0_0_140px_rgba(0,0,0,0.28)]" />
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(226,39,38,0.18),transparent_30%)]" />
           </div>
 
