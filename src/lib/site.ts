@@ -2,6 +2,26 @@ import type { Metadata } from 'next'
 
 export const SITE_NAME = 'Blind Teknologis'
 export const SITE_URL = 'https://blindteknologis.com'
+
+/** Official transparent logo — black/red, for light backgrounds */
+export const LOGO = {
+  src: '/logo.png',
+  width: 934,
+  height: 264,
+} as const
+
+/** Square brand mark derived from the logo eye icon */
+export const BRAND_MARK = {
+  src: '/favicon.png',
+  width: 512,
+  height: 512,
+} as const
+
+export const APPLE_TOUCH_ICON = {
+  src: '/apple-touch-icon.png',
+  width: 180,
+  height: 180,
+} as const
 export const DEFAULT_DESCRIPTION =
   'Blind Teknologis builds TekBox — a knowledge platform in active development for automotive service operations. TekBox sits on top of shop management systems like Tekmetric to deliver provenance-backed vehicle intelligence and honest data-gap handling.'
 
@@ -23,7 +43,7 @@ export const CONTACT_EMAILS = {
 
 /** Hero / section backdrop art — one image per dark inset band + inner pages + OG */
 export const HERO_IMAGES = {
-  home: '/images/hero-home.png',
+  home: '/images/hero-visual.png',
   platform: '/images/hero-platform.png',
   products: '/images/hero-page.png',
   contact: '/images/hero-contact.png',

@@ -1,10 +1,10 @@
 'use client'
 
 import { useState } from 'react'
-import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { ArrowRight, Menu, X } from 'lucide-react'
+import { SiteLogo } from '@/components/SiteLogo'
 import { NAV_ITEMS, SITE_NAME } from '@/lib/site'
 
 function isActive(pathname: string, pageHref: string) {
@@ -29,14 +29,7 @@ export function SiteHeader() {
           className="relative z-10 shrink-0"
           onClick={() => setMenuOpen(false)}
         >
-          <Image
-            src="/logo.png"
-            alt={SITE_NAME}
-            width={432}
-            height={288}
-            priority
-            className="h-[52px] w-auto sm:h-[58px] lg:h-[64px]"
-          />
+          <SiteLogo priority />
         </Link>
 
         <nav
