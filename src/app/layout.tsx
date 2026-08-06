@@ -1,7 +1,16 @@
 import type { ReactNode } from 'react'
 import type { Metadata } from 'next'
 import './globals.css'
-import { DEFAULT_DESCRIPTION, HERO_IMAGES, SITE_NAME, SITE_URL, absoluteUrl } from '@/lib/site'
+import {
+  APPLE_TOUCH_ICON,
+  BRAND_MARK,
+  DEFAULT_DESCRIPTION,
+  HERO_IMAGES,
+  LOGO,
+  SITE_NAME,
+  SITE_URL,
+  absoluteUrl,
+} from '@/lib/site'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -21,8 +30,8 @@ export const metadata: Metadata = {
   applicationName: SITE_NAME,
   category: 'business',
   icons: {
-    icon: '/favicon.png',
-    apple: '/logo.png',
+    icon: BRAND_MARK.src,
+    apple: APPLE_TOUCH_ICON.src,
   },
   manifest: '/site.webmanifest',
   openGraph: {
@@ -54,7 +63,7 @@ const organizationJsonLd = {
   '@type': 'Organization',
   name: SITE_NAME,
   url: SITE_URL,
-  logo: absoluteUrl('/logo.png'),
+  logo: absoluteUrl(LOGO.src),
   email: 'info@blindteknologis.com',
   description: DEFAULT_DESCRIPTION,
 }

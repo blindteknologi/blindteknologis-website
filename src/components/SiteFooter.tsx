@@ -1,6 +1,6 @@
-import Image from 'next/image'
 import Link from 'next/link'
 import { Mail, MapPin } from 'lucide-react'
+import { SiteLogo } from '@/components/SiteLogo'
 import { CONTACT_EMAILS, NAV_ITEMS, SITE_NAME } from '@/lib/site'
 
 function SocialMark({ label }: { label: 'LinkedIn' | 'X' | 'GitHub' }) {
@@ -30,17 +30,11 @@ function SocialMark({ label }: { label: 'LinkedIn' | 'X' | 'GitHub' }) {
 export function SiteFooter() {
   return (
     <footer className="bg-white">
-      <div className="section-shell py-10 sm:py-12 lg:py-14">
+      <div className="section-shell py-6 sm:py-8 lg:py-10">
         <div className="grid gap-12 md:grid-cols-[1.2fr_0.8fr_0.9fr]">
           <div>
             <Link href="/" aria-label={`${SITE_NAME} home`} className="inline-block">
-              <Image
-                src="/logo.png"
-                alt={SITE_NAME}
-                width={432}
-                height={288}
-                className="h-[52px] w-auto sm:h-[58px]"
-              />
+              <SiteLogo className="h-[52px] w-auto sm:h-[58px]" />
             </Link>
             <p className="mt-5 max-w-xs text-sm leading-7 text-copy">
               Blind Teknologis builds TekBox — service intelligence software in active development,
@@ -119,8 +113,10 @@ export function SiteFooter() {
         </div>
       </div>
 
-      <div className="bg-charcoal py-4 text-center text-xs tracking-[0.04em] text-white/45">
-        © 2026 Blind Teknologis. All rights reserved.
+      <div className="section-shell pb-6 sm:pb-8 lg:pb-10">
+        <div className="rounded-[10px] bg-charcoal py-4 text-center text-xs tracking-[0.04em] text-white/45">
+          © 2026 Blind Teknologis. All rights reserved.
+        </div>
       </div>
     </footer>
   )
