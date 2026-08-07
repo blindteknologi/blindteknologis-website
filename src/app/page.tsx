@@ -11,8 +11,10 @@ import {
   Wrench,
 } from 'lucide-react'
 import { DarkInsetSection } from '@/components/DarkInsetSection'
+import { IntegrationArchitectureIllustration } from '@/components/IntegrationArchitectureIllustration'
 import { MotionReveal } from '@/components/MotionReveal'
 import { HomeHero } from '@/components/HomeHero'
+import { ShopFloorIllustration } from '@/components/ShopFloorIllustration'
 import { SiteFooter } from '@/components/SiteFooter'
 import { SiteHeader } from '@/components/SiteHeader'
 import { SiteShell } from '@/components/SiteShell'
@@ -115,7 +117,7 @@ export default function HomePage() {
 
         {/* Block 4 — white */}
         <section className="bg-white py-18 sm:py-24">
-          <div className="section-shell max-w-3xl">
+          <div className="section-shell grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(300px,420px)] lg:items-center">
             <MotionReveal>
               <p className="eyebrow">About Us</p>
               <h2 className="section-heading mt-4">
@@ -123,12 +125,12 @@ export default function HomePage() {
                 <br />
                 Shop Floor
               </h2>
-              <p className="section-copy mt-5">
+              <p className="section-copy mt-5 max-w-xl">
                 Blind Teknologis is focused on the operational reality of service departments: missed
                 revenue, manual paperwork, inconsistent communication, and the pressure to move
                 faster without cutting corners.
               </p>
-              <p className="section-copy mt-4">
+              <p className="section-copy mt-4 max-w-xl">
                 TekBox does not replace your shop management system. It increases the intelligence of
                 the tools you already use — starting with Tekmetric — so advisors make better
                 recommendations with honest, provenance-backed vehicle context.
@@ -140,6 +142,9 @@ export default function HomePage() {
                 Learn More About Us
                 <ArrowRight size={14} aria-hidden="true" />
               </Link>
+            </MotionReveal>
+            <MotionReveal delay={0.08}>
+              <ShopFloorIllustration />
             </MotionReveal>
           </div>
         </section>
@@ -179,7 +184,7 @@ export default function HomePage() {
 
         {/* Block 6 — white */}
         <section id="integrations" className="bg-white py-18 sm:py-24 [scroll-margin-top:92px]">
-          <div className="section-shell max-w-3xl">
+          <div className="section-shell grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(300px,420px)] lg:items-center">
             <MotionReveal>
               <p className="eyebrow">Integrations</p>
               <h2 className="section-heading mt-4">
@@ -187,13 +192,13 @@ export default function HomePage() {
                 <br />
                 Vendor-Neutral Core.
               </h2>
-              <p className="section-copy mt-5">
+              <p className="section-copy mt-5 max-w-xl">
                 Blind Teknologis is applying for Tekmetric API access as an active execution path —
                 not a speculative partner grid. TekBox is designed as an intelligence layer that
                 maps into shop systems through adapters, without embedding vendor-specific business
                 logic in the core platform.
               </p>
-              <p className="section-copy mt-4">
+              <p className="section-copy mt-4 max-w-xl">
                 Additional shop-system adapters will be evaluated after Tekmetric connectivity is
                 proven. We do not list unverified partner logos or claim live integrations that are
                 not yet operational.
@@ -213,6 +218,9 @@ export default function HomePage() {
                   api@blindteknologis.com
                 </a>
               </div>
+            </MotionReveal>
+            <MotionReveal delay={0.08}>
+              <IntegrationArchitectureIllustration />
             </MotionReveal>
           </div>
         </section>
