@@ -90,7 +90,7 @@ If `nslookup` shows GitHub IPs but the browser still shows Google Sites, you are
 
 ## Still stuck?
 
-Contact **api@blindteknologis.com** with:
+Contact **support@blindteknologis.com** with:
 - Screenshot of Squarespace DNS records
 - Screenshot of Google Sites custom domain settings
 - Output of `nslookup blindteknologis.com`

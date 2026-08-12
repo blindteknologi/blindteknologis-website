@@ -1,260 +1,121 @@
-import Link from 'next/link'
-import {
-  ArrowRight,
-  BarChart3,
-  Clock3,
-  FileCheck2,
-  PlugZap,
-  ShieldCheck,
-  Target,
-  Users,
-  Wrench,
-} from 'lucide-react'
-import { DarkInsetSection } from '@/components/DarkInsetSection'
-import { IntegrationArchitectureIllustration } from '@/components/IntegrationArchitectureIllustration'
-import { MotionReveal } from '@/components/MotionReveal'
-import { HomeHero } from '@/components/HomeHero'
-import { ShopFloorIllustration } from '@/components/ShopFloorIllustration'
-import { SiteFooter } from '@/components/SiteFooter'
-import { SiteHeader } from '@/components/SiteHeader'
-import { SiteShell } from '@/components/SiteShell'
-import { ENGINEERING_PRINCIPLES, FEATURE_STRIP, HERO_IMAGES, buildMetadata } from '@/lib/site'
+import SiteHeader from "./components/SiteHeader";
+import SiteFooter from "./components/SiteFooter";
 
-export const metadata = buildMetadata({
-  path: '/',
-})
+const installSteps = [
+  { number: "01", title: "Choose", text: "Pick the extension that solves the problem slowing your shop down today." },
+  { number: "02", title: "Download", text: "Add only what your team needs—without replacing the systems already running your business." },
+  { number: "03", title: "Open", text: "Launch it inside your normal workflow and put the capability to work immediately." },
+];
 
-const featureIcons = [Clock3, Target, Users, BarChart3]
-const principleIcons = [ShieldCheck, FileCheck2, PlugZap, Wrench]
+const modules = [
+  { name: "ViNTECH", label: "Vehicle intelligence", text: "Turn a VIN into usable vehicle context without sending your team through another research maze.", image: "/assets/vin-capture.webp" },
+  { name: "Part-Tech", label: "Parts intelligence", text: "Bring parts research, fitment context, and clearer next actions closer to the repair order.", image: "/assets/maintenance-parts.webp" },
+  { name: "TyreTECH", label: "Tire intelligence", text: "Make tire information easier to identify, explain, and act on while the customer is still engaged.", image: "/assets/drivetrain-hologram.webp" },
+  { name: "TECHWriter", label: "Service writing", text: "Help advisors create clear, consistent service communication with less repetitive typing and fewer missed details.", image: "/assets/advisor-tablet.webp" },
+  { name: "MaintTECH", label: "Maintenance intelligence", text: "Surface relevant maintenance opportunities while the repair order is active—not after the moment has passed.", image: "/assets/inspection-tablet.webp" },
+];
 
-export default function HomePage() {
+export default function Home() {
   return (
-    <SiteShell>
+    <main>
       <SiteHeader />
-      <main id="main-content">
-        {/* Block 1 — hero image background */}
-        <HomeHero />
 
-        {/* Block 2 — white */}
-        <section className="bg-white py-10 sm:py-12">
-          <div className="section-shell grid gap-8 sm:grid-cols-2 xl:grid-cols-4">
-            {FEATURE_STRIP.map((feature, index) => {
-              const Icon = featureIcons[index]
-
-              return (
-                <MotionReveal key={feature.title} delay={index * 0.05}>
-                  <article>
-                    <div className="flex h-14 w-14 items-center justify-center rounded-full border border-brand-red/25 bg-white text-brand-red">
-                      <Icon size={20} aria-hidden="true" />
-                    </div>
-                    <h2 className="mt-5 text-sm font-semibold uppercase tracking-[0.08em] text-charcoal">
-                      {feature.title}
-                    </h2>
-                    <p className="mt-3 text-sm leading-6 text-copy">{feature.description}</p>
-                  </article>
-                </MotionReveal>
-              )
-            })}
+      <section className="dev-hero" id="top">
+        <div className="dev-hero__texture" aria-hidden="true" />
+        <div className="dev-hero__copy">
+          <p className="eyebrow"><i /> AUTOMOTIVE SOFTWARE INTEGRATIONS</p>
+          <h1>Build less friction<br />into every<br /><em>repair order.</em></h1>
+          <p className="hero-lede">Blind Teknologis develops focused extensions for auto repair shops—practical tools that add capability to the software your team already uses.</p>
+          <div className="hero-actions">
+            <a className="button button--red" href="#products">Explore the extensions <span>→</span></a>
+            <a className="text-link" href="/contact">Talk to Blind Teknologis</a>
           </div>
-        </section>
-
-        {/* Block 3 — dark hero */}
-        <DarkInsetSection id="about" src={HERO_IMAGES.platform} objectPosition="object-[68%_88%]">
-          <div className="grid gap-12 lg:grid-cols-[340px_minmax(0,1fr)] lg:items-start">
-            <MotionReveal>
-              <p className="eyebrow">How We Build</p>
-              <h2 className="font-display mt-4 text-[2.55rem] leading-[0.96] font-semibold uppercase tracking-[0.01em] text-white sm:text-[3rem]">
-                Software Built
-                <br />
-                Like Infrastructure
-              </h2>
-              <p className="mt-5 max-w-sm text-[0.95rem] leading-7 text-white/70">
-                Blind Teknologis designs software for automotive service operations. Our first
-                product, TekBox, is in active development — we&apos;ll share a full walkthrough
-                with real screenshots as it nears completion.
-              </p>
-              <Link
-                href="/about/"
-                className="mt-8 inline-flex items-center gap-2 text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-brand-red transition-colors hover:text-white"
-              >
-                Learn Our Approach
-                <ArrowRight size={14} aria-hidden="true" />
-              </Link>
-            </MotionReveal>
-
-            <div className="grid gap-4 sm:grid-cols-2">
-              {ENGINEERING_PRINCIPLES.map((principle, index) => {
-                const Icon = principleIcons[index]
-
-                return (
-                  <MotionReveal key={principle.title} delay={index * 0.04}>
-                    <Link
-                      href={principle.href}
-                      className="group flex h-full min-h-[190px] flex-col rounded-[18px] bg-black/45 px-5 py-5 text-white backdrop-blur-sm transition-transform duration-200 hover:-translate-y-1"
-                    >
-                      <Icon
-                        size={18}
-                        className={
-                          'highlight' in principle && principle.highlight
-                            ? 'text-brand-red'
-                            : 'text-white/88'
-                        }
-                        aria-hidden="true"
-                      />
-                      <h3 className="mt-6 text-[0.72rem] font-semibold uppercase tracking-[0.14em]">
-                        {principle.title}
-                      </h3>
-                      <p className="mt-3 text-sm leading-6 text-white/58">
-                        {principle.description}
-                      </p>
-                    </Link>
-                  </MotionReveal>
-                )
-              })}
-            </div>
+          <div className="hero-proof" aria-label="Blind Teknologis product approach">
+            <span>NO SYSTEM REPLACEMENT</span>
+            <span>FOCUSED MODULES</span>
+            <span>SHOP-FIRST DEVELOPMENT</span>
           </div>
-        </DarkInsetSection>
+        </div>
 
-        {/* Block 4 — white */}
-        <section className="bg-white py-18 sm:py-24">
-          <div className="section-shell grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(300px,420px)] lg:items-center">
-            <MotionReveal>
-              <p className="eyebrow">About Us</p>
-              <h2 className="section-heading mt-4">
-                Built for the
-                <br />
-                Shop Floor
-              </h2>
-              <p className="section-copy mt-5 max-w-xl">
-                Blind Teknologis is focused on the operational reality of service departments: missed
-                revenue, manual paperwork, inconsistent communication, and the pressure to move
-                faster without cutting corners.
-              </p>
-              <p className="section-copy mt-4 max-w-xl">
-                TekBox does not replace your shop management system. It increases the intelligence of
-                the tools you already use — starting with Tekmetric — so advisors make better
-                recommendations with honest, provenance-backed vehicle context.
-              </p>
-              <Link
-                href="/about/"
-                className="mt-8 inline-flex items-center gap-2 text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-brand-red transition-colors hover:text-brand-red-strong"
-              >
-                Learn More About Us
-                <ArrowRight size={14} aria-hidden="true" />
-              </Link>
-            </MotionReveal>
-            <MotionReveal delay={0.08}>
-              <ShopFloorIllustration />
-            </MotionReveal>
+        <div className="dev-hero__media">
+          <video autoPlay muted loop controls playsInline preload="metadata" poster="/assets/vehicle-toolbox.webp">
+            <source src="/assets/tekbox-autonomous-maintenance.mp4" type="video/mp4" />
+            Your browser does not support embedded video.
+          </video>
+          <div className="media-frame" aria-hidden="true" />
+          <div className="media-label media-label--top"><span>BLIND TEKNOLOGIS / DEVELOPMENT</span><strong>EXTENSIONS IN PROGRESS</strong></div>
+          <div className="media-label media-label--bottom"><span>MODULAR BY DESIGN</span><strong>ONE PROBLEM. ONE PURPOSE-BUILT TOOL.</strong></div>
+        </div>
+      </section>
+
+      <section className="three-clicks section-shell" id="how-it-works">
+        <div className="section-heading section-heading--center">
+          <p className="eyebrow eyebrow--dark"><i /> SMALL TOOLS. IMMEDIATE VALUE.</p>
+          <h2>Improve your shop<br /><span>in three clicks.</span></h2>
+          <p>Start with one capability. Add another when it earns its place. Move to the full TekBox suite when you want everything working together.</p>
+        </div>
+        <div className="click-track">
+          {installSteps.map((step) => (
+            <article className="click-step" key={step.number}>
+              <span>{step.number}</span><div className="click-icon" aria-hidden="true"><i /></div>
+              <h3>{step.title}</h3><p>{step.text}</p>
+            </article>
+          ))}
+        </div>
+        <p className="click-note">CHOOSE <i /> DOWNLOAD <i /> OPEN</p>
+      </section>
+
+      <section className="products" id="products">
+        <div className="products-intro">
+          <p className="eyebrow"><i /> THE BLIND TEKNOLOGIS PRODUCT LINE</p>
+          <h2>One complete suite.<br /><em>Five focused extensions.</em></h2>
+          <p>Buy the capability your shop needs now, or bring the entire system together with TekBox.</p>
+        </div>
+
+        <a className="suite-card" href="/tekbox">
+          <img src="/assets/system-map.webp" alt="Connected automotive data modules" />
+          <div className="suite-card__shade" />
+          <div className="suite-card__copy">
+            <span>THE COMPLETE SUITE / ALL MODULES</span><h3>TekBox</h3>
+            <p>ViNTECH, Part-Tech, TyreTECH, TECHWriter, and MaintTECH—combined into one connected automotive intelligence suite.</p>
+            <b>Explore TekBox <i>→</i></b>
           </div>
-        </section>
+        </a>
 
-        {/* Block 5 — dark hero */}
-        <DarkInsetSection
-          id="products"
-          src={HERO_IMAGES.products}
-          objectPosition="object-[center_right]"
-        >
-          <MotionReveal className="max-w-3xl">
-            <p className="eyebrow">Products</p>
-            <h2 className="font-display mt-4 text-[2.55rem] leading-[0.96] font-semibold uppercase tracking-[0.01em] text-white sm:text-[3rem]">
-              TekBox Is In
-              <br />
-              Active Development
-            </h2>
-            <p className="mt-5 max-w-2xl text-[0.95rem] leading-7 text-white/70">
-              TekBox is our first product — a knowledge platform for automotive service operations,
-              built around vehicle intelligence, maintenance context, and honest handling of what is
-              and isn&apos;t yet known about a vehicle.
-            </p>
-            <p className="mt-4 max-w-2xl text-[0.95rem] leading-7 text-white/70">
-              We&apos;re holding the full product tour until it&apos;s ready to show properly, with
-              real screenshots of the running system rather than a speculative feature list. The name
-              TekBox itself may change before that day comes.
-            </p>
-            <Link
-              href="/products/"
-              className="mt-8 inline-flex items-center gap-2 text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-brand-red transition-colors hover:text-white"
-            >
-              Current Product Notes
-              <ArrowRight size={14} aria-hidden="true" />
-            </Link>
-          </MotionReveal>
-        </DarkInsetSection>
-
-        {/* Block 6 — white */}
-        <section id="integrations" className="bg-white py-18 sm:py-24 [scroll-margin-top:92px]">
-          <div className="section-shell grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(300px,420px)] lg:items-center">
-            <MotionReveal>
-              <p className="eyebrow">Integrations</p>
-              <h2 className="section-heading mt-4">
-                Tekmetric First.
-                <br />
-                Vendor-Neutral Core.
-              </h2>
-              <p className="section-copy mt-5 max-w-xl">
-                Blind Teknologis is applying for Tekmetric API access as an active execution path —
-                not a speculative partner grid. TekBox is designed as an intelligence layer that
-                maps into shop systems through adapters, without embedding vendor-specific business
-                logic in the core platform.
-              </p>
-              <p className="section-copy mt-4 max-w-xl">
-                Additional shop-system adapters will be evaluated after Tekmetric connectivity is
-                proven. We do not list unverified partner logos or claim live integrations that are
-                not yet operational.
-              </p>
-              <div className="mt-8 flex flex-wrap gap-4">
-                <Link
-                  href="/integrations/"
-                  className="inline-flex items-center gap-2 text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-brand-red transition-colors hover:text-brand-red-strong"
-                >
-                  Integration Approach
-                  <ArrowRight size={14} aria-hidden="true" />
-                </Link>
-                <a
-                  href="mailto:api@blindteknologis.com"
-                  className="inline-flex items-center gap-2 text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-copy transition-colors hover:text-charcoal"
-                >
-                  api@blindteknologis.com
-                </a>
+        <div className="module-grid">
+          {modules.map((module, index) => (
+            <article className="module-card" key={module.name}>
+              <div className="module-card__image"><img src={module.image} alt="" /><span>0{index + 1}</span></div>
+              <div className="module-card__copy">
+                <small>{module.label}</small><h3>{module.name}</h3><p>{module.text}</p>
+                <a href={`mailto:sales@blindteknologis.com?subject=${encodeURIComponent(module.name + " availability")}`}>Ask about this module <span>→</span></a>
               </div>
-            </MotionReveal>
-            <MotionReveal delay={0.08}>
-              <IntegrationArchitectureIllustration />
-            </MotionReveal>
-          </div>
-        </section>
+            </article>
+          ))}
+        </div>
+      </section>
 
-        {/* Block 7 — dark hero CTA */}
-        <DarkInsetSection
-          id="contact"
-          src={HERO_IMAGES.contact}
-          objectPosition="object-[center_right]"
-          contentClassName="px-6 py-14 text-center sm:px-10 sm:py-20 lg:px-12 lg:py-24"
-        >
-          <div className="mx-auto max-w-2xl">
-            <MotionReveal>
-              <h2 className="font-display text-[2.7rem] leading-[0.95] font-semibold uppercase tracking-[0.01em] text-white sm:text-[3.6rem]">
-                Ready to Modernize
-                <br />
-                Your Shop?
-              </h2>
-              <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-white/68 sm:text-base">
-                Request early access to follow TekBox development, or contact us about Tekmetric and
-                shop-system integration planning.
-              </p>
-              <Link
-                href="/request-early-access/"
-                className="pill-button mt-8 bg-brand-red text-white hover:bg-brand-red-strong"
-              >
-                Request Early Access
-                <ArrowRight size={14} aria-hidden="true" />
-              </Link>
-            </MotionReveal>
-          </div>
-        </DarkInsetSection>
-      </main>
+      <section className="company-story" id="company">
+        <div className="company-story__image"><img src="/assets/underhood-tablet.webp" alt="Automotive professional using connected technology in a repair shop" /><span>BUILT AROUND REAL SHOP PRESSURE</span></div>
+        <div className="company-story__copy">
+          <p className="eyebrow"><i /> BLIND TEKNOLOGIS</p>
+          <h2>Development with<br /><em>a service advisor’s perspective.</em></h2>
+          <p>We build from the counter outward. Every extension begins with repetitive work, lost attention, or overlooked opportunity inside a real service department.</p>
+          <p>The goal is not more software to manage. It is less work to carry, more confidence in every recommendation, and more profit captured from the work already in front of the shop.</p>
+          <a className="text-link" href="/contact">Start a conversation</a>
+        </div>
+      </section>
+
+      <section className="closing-cta">
+        <span>BLIND TEKNOLOGIS / AUTOMOTIVE SOFTWARE DEVELOPMENT</span>
+        <h2>Choose one extension.<br />Or unlock the whole box.</h2>
+        <div>
+          <a className="button button--red" href="/tekbox">Explore TekBox <span>→</span></a>
+          <a className="button button--ghost" href="mailto:sales@blindteknologis.com?subject=Blind%20Teknologis%20Product%20Availability">Ask about availability <span>→</span></a>
+        </div>
+      </section>
+
       <SiteFooter />
-    </SiteShell>
-  )
+    </main>
+  );
 }

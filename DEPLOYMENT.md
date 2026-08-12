@@ -59,4 +59,4 @@ npm run preview
 
 ## Contact
 
-Deployment questions: api@blindteknologis.com
+Deployment questions: support@blindteknologis.com
