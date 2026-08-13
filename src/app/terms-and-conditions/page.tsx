@@ -11,7 +11,7 @@ export default function TermsPage() {
         <p className="legal-date">Effective August 8, 2026</p>
         <article>
           <h2>Website use</h2>
-          <p>This website provides general information about Blind Teknologis and products currently in development. You may use the site for lawful informational and business inquiry purposes.</p>
+          <p>This website provides general information about Blind Teknologis and TekBox, which is currently in development. You may use the site for lawful informational and business inquiry purposes.</p>
           <h2>Development status</h2>
           <p>TekBox concepts, integrations, enhanced features, pilot availability, designs, descriptions, timelines, and functionality may change before release. Website content is not a guarantee that any specific capability or integration will become generally available.</p>
           <h2>Early access</h2>

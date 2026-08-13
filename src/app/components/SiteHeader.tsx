@@ -7,11 +7,11 @@ export default function SiteHeader() {
       <Link href="/" aria-label="Blind Teknologis home"><BrandLogo /></Link>
       <nav>
         <Link href="/#how-it-works">How It Works</Link>
-        <Link href="/#products">Products</Link>
+        <Link href="/#tekbox">TekBox</Link>
         <Link href="/#company">Company</Link>
         <Link href="/contact">Contact</Link>
       </nav>
-      <Link className="nav-cta" href="/#products">View products</Link>
+      <Link className="nav-cta" href="/#tekbox">Explore TekBox</Link>
     </header>
   );
 }

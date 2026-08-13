@@ -1,7 +1,12 @@
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 
-const included = ["ViNTECH", "Part-Tech", "TyreTECH", "TECHWriter", "MaintTECH"];
+const outcomes = [
+  "Less repetitive work",
+  "Clearer customer conversations",
+  "Stronger service recommendations",
+  "More opportunity captured",
+];
 
 export default function TekBoxPage() {
   return (
@@ -9,9 +14,9 @@ export default function TekBoxPage() {
       <SiteHeader />
       <section className="tekbox-hero">
         <div className="tekbox-hero__copy">
-          <p className="eyebrow"><i /> THE COMPLETE BLIND TEKNOLOGIS SUITE</p>
-          <h1>Every extension.<br />One <em>TekBox.</em></h1>
-          <p>TekBox brings every Blind Teknologis module together for shops that want the complete connected experience.</p>
+          <p className="eyebrow"><i /> BUILT FOR SERVICE ADVISORS</p>
+          <h1>The first tool box<br />designed for <em>advisors.</em></h1>
+          <p>TekBox is one connected product built to help service advisors work with more confidence, less friction, and better information at the moment it matters.</p>
           <a className="button button--red" href="mailto:sales@blindteknologis.com?subject=TekBox%20availability">Ask about TekBox <span>→</span></a>
         </div>
         <div className="tekbox-hero__media">
@@ -20,17 +25,17 @@ export default function TekBoxPage() {
       </section>
       <section className="tekbox-included">
         <div>
-          <p className="eyebrow eyebrow--dark"><i /> INCLUDED IN THE SUITE</p>
-          <h2>Five focused tools.<br /><span>Designed to work as one.</span></h2>
-          <p>This temporary product page will be expanded as final product imagery, release details, and module specifications are approved.</p>
+          <p className="eyebrow eyebrow--dark"><i /> WHAT TEKBOX IS BUILT TO CHANGE</p>
+          <h2>Less time chasing details.<br /><span>More time advising.</span></h2>
+          <p>TekBox is being developed around the work service advisors carry every day—not around another list of software features to manage.</p>
         </div>
-        <ol>{included.map((name, index) => <li key={name}><span>0{index + 1}</span><strong>{name}</strong><i>INCLUDED</i></li>)}</ol>
+        <ol>{outcomes.map((outcome, index) => <li key={outcome}><span>0{index + 1}</span><strong>{outcome}</strong><i>TEKBOX</i></li>)}</ol>
       </section>
       <section className="tekbox-preview">
         <img src="/assets/system-map.webp" alt="TekBox connected automotive software system" />
         <div>
-          <span>PRODUCT PAGE IN DEVELOPMENT</span><h2>The full TekBox experience is being assembled.</h2>
-          <p>For current development, integration, and availability questions, contact the Blind Teknologis team directly.</p>
+          <span>TEKBOX IS IN DEVELOPMENT</span><h2>One product for the people who keep the service drive moving.</h2>
+          <p>For development, integration, early access, and availability questions, contact Blind Teknologis directly.</p>
           <a className="text-link" href="mailto:info@blindteknologis.com?subject=TekBox%20information">info@blindteknologis.com</a>
         </div>
       </section>
