@@ -9,8 +9,8 @@ const contacts = [
 
 export default function ContactPage() {
   return (
-    <main className="subpage">
-      <SiteHeader />
+    <main className="theme-bt subpage">
+      <SiteHeader variant="studio" />
       <section className="subpage-hero">
         <p className="eyebrow"><i /> CONTACT BLIND TEKNOLOGIS</p>
         <h1>Start the right<br /><em>conversation.</em></h1>
@@ -26,7 +26,7 @@ export default function ContactPage() {
           </a>
         ))}
       </section>
-      <SiteFooter />
+      <SiteFooter variant="studio" />
     </main>
   );
 }

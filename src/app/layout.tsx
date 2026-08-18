@@ -6,8 +6,12 @@ import "@fontsource/rajdhani/700.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Blind Teknologis | TekBox for Service Advisors",
-  description: "TekBox is the first tool box designed for service advisors—one connected product built to reduce workload, strengthen recommendations, and improve the service drive.",
+  title: {
+    default: "Blind Teknologis | Software Development Studio",
+    template: "%s | Blind Teknologis",
+  },
+  description:
+    "Blind Teknologis is a software development studio. TekBox, a digital toolbox for service advisors, is in active development.",
   other: {
     "codex-preview": "development",
   },

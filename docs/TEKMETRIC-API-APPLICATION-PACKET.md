@@ -76,7 +76,7 @@ Terms: https://blindteknologis.com/terms/
 
 | Item | Location / status |
 |------|-------------------|
-| Marketing site | https://blindteknologis.com |
+| Marketing site | https://blindteknologis.com (studio home); TekBox product landing at /tekbox/ |
 | Products (in development + real features) | /products/ |
 | Integrations (Tekmetric-first, no fake logo wall) | /integrations/ |
 | About (mission/principles; no fake stats) | /about/ |

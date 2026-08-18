@@ -3,8 +3,8 @@ import SiteFooter from "../components/SiteFooter";
 
 export default function PrivacyPolicyPage() {
   return (
-    <main className="subpage">
-      <SiteHeader />
+    <main className="theme-bt subpage">
+      <SiteHeader variant="studio" />
       <section className="legal-page">
         <p className="eyebrow"><i /> PRIVACY POLICY</p>
         <h1>Privacy, without<br /><em>the fine-print fog.</em></h1>
@@ -22,7 +22,7 @@ export default function PrivacyPolicyPage() {
           <p>We may update this policy as Blind Teknologis and TekBox develop. The effective date above identifies the current version.</p>
         </article>
       </section>
-      <SiteFooter />
+      <SiteFooter variant="studio" />
     </main>
   );
 }

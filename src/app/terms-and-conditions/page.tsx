@@ -3,8 +3,8 @@ import SiteFooter from "../components/SiteFooter";
 
 export default function TermsPage() {
   return (
-    <main className="subpage">
-      <SiteHeader />
+    <main className="theme-bt subpage">
+      <SiteHeader variant="studio" />
       <section className="legal-page">
         <p className="eyebrow"><i /> TERMS &amp; CONDITIONS</p>
         <h1>Clear terms for an<br /><em>early-stage product.</em></h1>
@@ -24,7 +24,7 @@ export default function TermsPage() {
           <p>Questions about these terms may be sent to <a href="mailto:info@blindteknologis.com">info@blindteknologis.com</a>.</p>
         </article>
       </section>
-      <SiteFooter />
+      <SiteFooter variant="studio" />
     </main>
   );
 }
