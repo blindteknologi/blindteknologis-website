@@ -6,7 +6,7 @@ export default function SiteFooter() {
     <footer>
       <Link href="/" aria-label="Blind Teknologis home"><BrandLogo footer /></Link>
       <div className="footer-center">
-        <p>TekBox is the digital tool box built for the people who keep the service drive moving.</p>
+        <p>Web and software development built around real automotive operations.</p>
         <nav aria-label="Legal and contact">
           <Link href="/tekbox">TekBox</Link>
           <Link href="/contact">Contact Us</Link>
@@ -14,7 +14,7 @@ export default function SiteFooter() {
           <Link href="/terms-and-conditions">Terms &amp; Conditions</Link>
         </nav>
       </div>
-      <small>TekBox and its integrations are in development. Third-party names and trademarks belong to their respective owners. No endorsement or official partnership is implied unless stated in writing.</small>
+      <small>© 2026 Blind Teknologis. TekBox and its integrations are in development. Third-party names and trademarks belong to their respective owners.</small>
     </footer>
   );
 }

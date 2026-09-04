@@ -1,100 +1,47 @@
 import SiteHeader from "./components/SiteHeader";
 import SiteFooter from "./components/SiteFooter";
 
-const advisorWorkflow = [
-  { number: "01", title: "Know", text: "Bring useful vehicle and service context forward while the repair order is still active." },
-  { number: "02", title: "Explain", text: "Turn complex information into clear recommendations customers can understand and trust." },
-  { number: "03", title: "Act", text: "Move from information to the next best action without bouncing between disconnected tools." },
+const capabilities = [
+  { index: "01", title: "Web experiences", text: "Focused websites and portals that turn complicated automotive services into clear next steps.", image: "/assets/bt/web-experiences-original.webp" },
+  { index: "02", title: "Connected workflows", text: "Practical integrations that move information where your team needs it without adding another burden.", image: "/assets/bt/connected-workflows-original.webp" },
+  { index: "03", title: "Purpose-built software", text: "Tools designed from the real pressure, habits, and opportunities found inside a working repair shop.", image: "/assets/bt/purpose-built-software-original.webp" },
 ];
 
 export default function Home() {
   return (
-    <main>
+    <main className="bt-site bt-v2">
       <SiteHeader />
-
-      <section className="dev-hero" id="top">
-        <div className="dev-hero__texture" aria-hidden="true" />
-        <div className="dev-hero__copy">
-          <p className="eyebrow"><i /> TEKBOX / BUILT FOR THE SERVICE DRIVE</p>
-          <h1>The first tool box<br />designed for<br /><em>advisors.</em></h1>
-          <p className="hero-lede">TekBox is one connected workspace built around the people at the counter—helping advisors reduce repetitive work, make stronger recommendations, and capture more of the opportunity already inside every repair order.</p>
-          <div className="hero-actions">
-            <a className="button button--red" href="#tekbox">Explore TekBox <span>→</span></a>
-            <a className="text-link" href="/contact">Talk to Blind Teknologis</a>
-          </div>
-          <div className="hero-proof" aria-label="Blind Teknologis product approach">
-            <span>ONE CONNECTED PRODUCT</span>
-            <span>BUILT FOR SERVICE ADVISORS</span>
-            <span>DESIGNED AROUND REAL SHOP PRESSURE</span>
-          </div>
+      <section className="bt2-hero" id="top">
+        <div className="bt2-hero__rule"><span>01</span><b>BLIND TEKNOLOGIS</b><small>WEB + SOFTWARE DEVELOPMENT</small></div>
+        <div className="bt2-hero__copy">
+          <p className="eyebrow"><i /> BUILT INSIDE THE INDUSTRY WE SERVE</p>
+          <h1>Web development with <em>service-drive instincts.</em></h1>
+          <p>We create sharp digital experiences, connected workflows, and practical software for automotive businesses—built by people who understand the work behind the screen.</p>
+          <div className="hero-actions"><a className="button button--red" href="/contact">Start a project <span>→</span></a><a className="bt2-outline-link" href="#story">Read our story</a></div>
         </div>
-
-        <div className="dev-hero__media">
-          <video autoPlay muted loop controls playsInline preload="metadata" poster="/assets/vehicle-toolbox.webp">
-            <source src="/assets/tekbox-autonomous-maintenance.mp4" type="video/mp4" />
-            Your browser does not support embedded video.
-          </video>
-          <div className="media-frame" aria-hidden="true" />
-          <div className="media-label media-label--top"><span>BLIND TEKNOLOGIS / DEVELOPMENT</span><strong>TEKBOX IN DEVELOPMENT</strong></div>
-          <div className="media-label media-label--bottom"><span>BUILT FOR THE COUNTER</span><strong>ONE TOOL BOX. A BETTER SERVICE DRIVE.</strong></div>
-        </div>
+        <div className="bt2-hero__visual" aria-hidden="true"><div className="bt2-orbit"><span>WEB</span><span>FLOW</span><span>BUILD</span></div><img src="/assets/bt/development-platform-original.webp" alt="" /></div>
+        <div className="bt2-hero__footer"><span>AUTOMOTIVE EXPERIENCE</span><span>DIGITAL PRODUCT DESIGN</span><span>CONNECTED SYSTEMS</span></div>
       </section>
 
-      <section className="three-clicks section-shell" id="how-it-works">
-        <div className="section-heading section-heading--center">
-          <p className="eyebrow eyebrow--dark"><i /> THE ADVISOR WORKFLOW</p>
-          <h2>Know more. Explain it clearly.<br /><span>Move work forward.</span></h2>
-          <p>TekBox is designed around the way service advisors actually work—from the first conversation to the final recommendation.</p>
-        </div>
-        <div className="click-track">
-          {advisorWorkflow.map((step) => (
-            <article className="click-step" key={step.number}>
-              <span>{step.number}</span><div className="click-icon" aria-hidden="true"><i /></div>
-              <h3>{step.title}</h3><p>{step.text}</p>
-            </article>
-          ))}
-        </div>
-        <p className="click-note">KNOW <i /> EXPLAIN <i /> ACT</p>
+      <section className="bt2-manifesto"><p>NOT AN OUTSIDE AGENCY LEARNING YOUR INDUSTRY.</p><h2>Twenty years of automotive operations—translated into digital products people will actually use.</h2></section>
+
+      <section className="bt2-capabilities section-shell" id="services">
+        <div className="bt2-section-index"><span>02</span><b>WHAT WE BUILD</b></div>
+        <div className="bt2-capability-grid">{capabilities.map((item) => <article key={item.index}><div className="bt2-card-image"><img src={item.image} alt="" /><span>{item.index}</span></div><h3>{item.title}</h3><p>{item.text}</p></article>)}</div>
       </section>
 
-      <section className="products" id="tekbox">
-        <div className="products-intro">
-          <p className="eyebrow"><i /> ONE PRODUCT / BUILT FOR ADVISORS</p>
-          <h2>Meet the service advisor’s<br /><em>digital tool box.</em></h2>
-          <p>TekBox brings the information, guidance, and workflow support an advisor needs into one connected experience.</p>
-        </div>
-
-        <a className="suite-card" href="/tekbox">
-          <img src="/assets/system-map.webp" alt="TekBox connected automotive service workspace" />
-          <div className="suite-card__shade" />
-          <div className="suite-card__copy">
-            <span>THE FIRST TOOL BOX DESIGNED FOR ADVISORS</span><h3>TekBox</h3>
-            <p>One product designed to reduce workload, strengthen every recommendation, and help service advisors turn shop knowledge into action.</p>
-            <b>Explore TekBox <i>→</i></b>
-          </div>
-        </a>
+      <section className="bt2-process" id="approach">
+        <div className="bt2-process__title"><span>03 / HOW WE WORK</span><h2>Find the friction.<br />Design the answer.<br /><em>Build the advantage.</em></h2></div>
+        <div className="bt2-process__steps"><article><b>01</b><div><h3>Listen inside the operation</h3><p>Understand the people, pressure, bottlenecks, and business goal before deciding what to build.</p></div></article><article><b>02</b><div><h3>Make the complex feel obvious</h3><p>Shape the experience around adoption, clarity, and the fewest possible steps.</p></div></article><article><b>03</b><div><h3>Release something useful</h3><p>Deliver a dependable product that earns its place in the daily workflow.</p></div></article></div>
       </section>
 
-      <section className="company-story" id="company">
-        <div className="company-story__image"><img src="/assets/underhood-tablet.webp" alt="Automotive professional using connected technology in a repair shop" /><span>BUILT AROUND REAL SHOP PRESSURE</span></div>
-        <div className="company-story__copy">
-          <p className="eyebrow"><i /> BLIND TEKNOLOGIS</p>
-          <h2>Development with<br /><em>a service advisor’s perspective.</em></h2>
-          <p>We build from the counter outward. TekBox begins with the repetitive work, lost attention, and overlooked opportunity inside a real service department.</p>
-          <p>The goal is not more software to manage. It is less work to carry, more confidence in every recommendation, and more profit captured from the work already in front of the shop.</p>
-          <a className="text-link" href="/contact">Start a conversation</a>
-        </div>
+      <section className="bt2-story" id="story">
+        <div className="bt2-story__media"><div className="bt2-story__proof"><strong>20+</strong><span>YEARS ON THE SERVICE DRIVE</span><p>3 NATIONAL DEALERSHIP CHAINS<br />4 INDEPENDENT REPAIR SHOPS<br />ONE INDUSTRY-FIRST PERSPECTIVE</p></div></div>
+        <div className="bt2-story__copy"><p className="eyebrow eyebrow--dark"><i /> FROM THE SERVICE DRIVE TO SOFTWARE</p><h2>Experience became the blueprint.</h2><p>I entered the automotive industry at 20, beginning in quick lube before advancing through independent repair, management, dealership environments, an independent franchise, and an ambitious growing repair shop.</p><p>Across three national dealership chains and four independent shops, my career centered on setting sales records, improving profitability, leading teams, and turning inspections into transparent information customers could trust.</p><p>When the tools I built for myself began removing hours of repetitive work from the day, automotive experience and a lifelong interest in technology became Blind Teknologis.</p><div className="bt2-story__signature"><b>TYSON OLSEN</b><span>FOUNDER &amp; PRODUCT DIRECTOR</span></div></div>
       </section>
 
-      <section className="closing-cta">
-        <span>BLIND TEKNOLOGIS / AUTOMOTIVE SOFTWARE DEVELOPMENT</span>
-        <h2>Give your service advisors<br />a tool box built for them.</h2>
-        <div>
-          <a className="button button--red" href="/tekbox">Explore TekBox <span>→</span></a>
-          <a className="button button--ghost" href="mailto:sales@blindteknologis.com?subject=TekBox%20availability">Ask about availability <span>→</span></a>
-        </div>
-      </section>
-
+      <section className="bt2-tekbox" id="tekbox"><div className="bt2-tekbox__copy"><span>A BLIND TEKNOLOGIS PRODUCT / 01</span><h2>The first Tool Box designed for advisors.</h2><p>Meet TekBox: proven service-lane methods transformed into one digital toolbox that helps advisors reduce workload, strengthen relationships, and build the shop’s future.</p><a className="button button--orange" href="/tekbox">Enter TekBox <b>→</b></a></div><div className="bt2-tekbox__image"><img src="/assets/tekbox/tekbox-logo.png" alt="TekBox" /><img src="/assets/tekbox/advisor-consultation.webp" alt="A service advisor using TekBox to guide a customer" /></div></section>
+      <section className="bt2-closing"><p>TRANSPARENCY / TRUST / BETTER WORK</p><h2>Build something your team is glad to open.</h2><a href="/contact">START A PROJECT <span>↗</span></a></section>
       <SiteFooter />
     </main>
   );
